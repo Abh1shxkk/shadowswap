@@ -46,9 +46,25 @@ declare module "hardhat/types/runtime" {
       signerOrOptions?: ethers.Signer | FactoryOptions
     ): Promise<Contracts.FHECounter__factory>;
     getContractFactory(
+      name: "MockToken",
+      signerOrOptions?: ethers.Signer | FactoryOptions
+    ): Promise<Contracts.MockToken__factory>;
+    getContractFactory(
       name: "ReviewCardsFHE",
       signerOrOptions?: ethers.Signer | FactoryOptions
     ): Promise<Contracts.ReviewCardsFHE__factory>;
+    getContractFactory(
+      name: "ShadowSwap",
+      signerOrOptions?: ethers.Signer | FactoryOptions
+    ): Promise<Contracts.ShadowSwap__factory>;
+    getContractFactory(
+      name: "ShadowSwapV2",
+      signerOrOptions?: ethers.Signer | FactoryOptions
+    ): Promise<Contracts.ShadowSwapV2__factory>;
+    getContractFactory(
+      name: "ShadowToken",
+      signerOrOptions?: ethers.Signer | FactoryOptions
+    ): Promise<Contracts.ShadowToken__factory>;
     getContractFactory(
       name: "SimpleVoting_uint32",
       signerOrOptions?: ethers.Signer | FactoryOptions
@@ -95,10 +111,30 @@ declare module "hardhat/types/runtime" {
       signer?: ethers.Signer
     ): Promise<Contracts.FHECounter>;
     getContractAt(
+      name: "MockToken",
+      address: string | ethers.Addressable,
+      signer?: ethers.Signer
+    ): Promise<Contracts.MockToken>;
+    getContractAt(
       name: "ReviewCardsFHE",
       address: string | ethers.Addressable,
       signer?: ethers.Signer
     ): Promise<Contracts.ReviewCardsFHE>;
+    getContractAt(
+      name: "ShadowSwap",
+      address: string | ethers.Addressable,
+      signer?: ethers.Signer
+    ): Promise<Contracts.ShadowSwap>;
+    getContractAt(
+      name: "ShadowSwapV2",
+      address: string | ethers.Addressable,
+      signer?: ethers.Signer
+    ): Promise<Contracts.ShadowSwapV2>;
+    getContractAt(
+      name: "ShadowToken",
+      address: string | ethers.Addressable,
+      signer?: ethers.Signer
+    ): Promise<Contracts.ShadowToken>;
     getContractAt(
       name: "SimpleVoting_uint32",
       address: string | ethers.Addressable,
@@ -138,9 +174,25 @@ declare module "hardhat/types/runtime" {
       signerOrOptions?: ethers.Signer | DeployContractOptions
     ): Promise<Contracts.FHECounter>;
     deployContract(
+      name: "MockToken",
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.MockToken>;
+    deployContract(
       name: "ReviewCardsFHE",
       signerOrOptions?: ethers.Signer | DeployContractOptions
     ): Promise<Contracts.ReviewCardsFHE>;
+    deployContract(
+      name: "ShadowSwap",
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.ShadowSwap>;
+    deployContract(
+      name: "ShadowSwapV2",
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.ShadowSwapV2>;
+    deployContract(
+      name: "ShadowToken",
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.ShadowToken>;
     deployContract(
       name: "SimpleVoting_uint32",
       signerOrOptions?: ethers.Signer | DeployContractOptions
@@ -187,10 +239,30 @@ declare module "hardhat/types/runtime" {
       signerOrOptions?: ethers.Signer | DeployContractOptions
     ): Promise<Contracts.FHECounter>;
     deployContract(
+      name: "MockToken",
+      args: any[],
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.MockToken>;
+    deployContract(
       name: "ReviewCardsFHE",
       args: any[],
       signerOrOptions?: ethers.Signer | DeployContractOptions
     ): Promise<Contracts.ReviewCardsFHE>;
+    deployContract(
+      name: "ShadowSwap",
+      args: any[],
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.ShadowSwap>;
+    deployContract(
+      name: "ShadowSwapV2",
+      args: any[],
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.ShadowSwapV2>;
+    deployContract(
+      name: "ShadowToken",
+      args: any[],
+      signerOrOptions?: ethers.Signer | DeployContractOptions
+    ): Promise<Contracts.ShadowToken>;
     deployContract(
       name: "SimpleVoting_uint32",
       args: any[],

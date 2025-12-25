@@ -3,4 +3,8 @@
 /* eslint-disable */
 export * as reviewCardsFheUint32Sol from "./ReviewCardsFHE_uint32.sol";
 export { FHECounter__factory } from "./FHECounter__factory";
+export { MockToken__factory } from "./MockToken__factory";
+export { ShadowSwap__factory } from "./ShadowSwap__factory";
+export { ShadowSwapV2__factory } from "./ShadowSwapV2__factory";
+export { ShadowToken__factory } from "./ShadowToken__factory";
 export { SimpleVoting_uint32__factory } from "./SimpleVoting_uint32__factory";

@@ -4,4 +4,8 @@
 import type * as reviewCardsFheUint32Sol from "./ReviewCardsFHE_uint32.sol";
 export type { reviewCardsFheUint32Sol };
 export type { FHECounter } from "./FHECounter";
+export type { MockToken } from "./MockToken";
+export type { ShadowSwap } from "./ShadowSwap";
+export type { ShadowSwapV2 } from "./ShadowSwapV2";
+export type { ShadowToken } from "./ShadowToken";
 export type { SimpleVoting_uint32 } from "./SimpleVoting_uint32";
